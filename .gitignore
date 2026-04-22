@@ -1,0 +1,16 @@
+# Vivado logs and generated files
+*.log
+*.jou
+*.pb
+*.str
+*.wdb
+*.vcd
+*.backup.*
+vivado_pid*
+xsim.dir/
+
+# Simulation output directories
+sim/pp_ctrl_xsim/
+sim/pp_ctrl_sim/
+*.swp
+.Xil/
